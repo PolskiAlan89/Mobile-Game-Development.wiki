@@ -22,6 +22,7 @@
 <img width="411" height="573" alt="image" src="https://github.com/user-attachments/assets/7d30a86b-fc00-4436-98eb-f0fc0feddc03" />
 
 - Each minigame would have different control schemes, as some might need the player to swipe or tilt the phone, however with the most basic touch controls this is how it would look like - having the task in the upper top of the screen and the controls at the bottom, being able to reach the controls while holding the phone one-handed.
+- There would be a pause button top right which then allows players to resume, restart, change settings or quit.
 
 - 
 <img width="433" height="576" alt="image" src="https://github.com/user-attachments/assets/30d71325-2599-4d1d-b385-d41119f10261" />
